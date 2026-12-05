@@ -1,0 +1,39 @@
+Kippkugel - Sound-Quellen
+Alle Dateien von Kenney (www.kenney.nl), aus den offiziellen Kenney-Starter-Kits auf GitHub.
+Lizenz der Starter-Kits: MIT License, Copyright (c) 2023/2025 Kenney. Lizenztext unten.
+Umgewandelt von OGG nach MP3 (mono, 96 kbit/s), sonst unveraendert.
+
+hit1.mp3   <- sounds/placement-a.ogg   https://github.com/KenneyNL/Starter-Kit-City-Builder
+hit2.mp3   <- sounds/placement-b.ogg   https://github.com/KenneyNL/Starter-Kit-City-Builder
+hit3.mp3   <- sounds/placement-c.ogg   https://github.com/KenneyNL/Starter-Kit-City-Builder
+hit4.mp3   <- sounds/placement-d.ogg   https://github.com/KenneyNL/Starter-Kit-City-Builder
+click.mp3  <- sounds/rotate.ogg        https://github.com/KenneyNL/Starter-Kit-City-Builder
+thud.mp3   <- sounds/land.ogg          https://github.com/KenneyNL/Starter-Kit-3D-Platformer
+fall.mp3   <- sounds/fall.ogg          https://github.com/KenneyNL/Starter-Kit-3D-Platformer
+coin.mp3   <- sounds/coin.ogg          https://github.com/KenneyNL/Starter-Kit-3D-Platformer
+squish.mp3 <- sounds/break.ogg         https://github.com/KenneyNL/Starter-Kit-3D-Platformer
+boost.mp3  <- sounds/jump_a.ogg        https://github.com/KenneyNL/Starter-Kit-FPS
+
+Rollgeraeusch: im Code erzeugt (gefiltertes Rauschen, folgt der Geschwindigkeit).
+
+MIT License
+
+Copyright (c) 2023 Kenney
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
